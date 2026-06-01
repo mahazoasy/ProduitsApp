@@ -1,4 +1,3 @@
-// src/services/api.ts
 import axios from 'axios';
 
 // URL de base de l'API
@@ -32,7 +31,7 @@ export interface ProductsResponse {
   limit: number;
 }
 
-// Récupérer tous les produits (paginé)
+// Recuperer tous les produits (paginé)
 export const fetchProducts = async (limit: number, skip: number): Promise<ProductsResponse> => {
   const response = await api.get<ProductsResponse>(`/products`, {
     params: { limit, skip },
